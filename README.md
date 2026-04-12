@@ -9,7 +9,7 @@
 
 
 
-* Techstack: ".py", ".c++", ".html", ".css", ".js"
+* Techstack: ".py", "ts", ".html", ".css", ".js"
 
 ## GitHub Stats
 
