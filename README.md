@@ -18,7 +18,3 @@ Estudiante de Ingeniería en Computación en el Instituto Tecnológico de Costa 
 - **Driver para teclado AULA F75 (Linux):** configuración del teclado por ingeniería inversa del protocolo HID.
 - **Apple Music Rust:** reproductor de escritorio ligero con Rust y Tauri.
 - **Batalla Naval con agente Monte Carlo:** proyecto de Análisis de Algoritmos, con un agente que juega contra el usuario. [Ver](https://github.com/Salaaaaas/PRY2-analisis)
-
-## Estadísticas
-
-![Top lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=Salaaaaas&layout=compact&theme=default&hide_border=true&langs_count=8)
