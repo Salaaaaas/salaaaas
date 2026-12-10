@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en Computación en el Instituto Tecnológico de Costa Rica. Construyo páginas web y software a la medida.
 
-- **Portafolio:** [sebassldev.vercel.app](https://sebassldev.vercel.app)
+- **Portafolio:** [sebassl.dev](https://sebassl.dev)
 - **CV:** [Descargar PDF](https://sebassldev.vercel.app/cv.pdf)
 - **Trabajo para clientes:** [Esteti'Kas](https://estetikascr.com), sitio y reservas en línea para una clínica de medicina estética
 
