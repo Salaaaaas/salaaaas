@@ -1,18 +1,24 @@
-# Hey I'm Sebastian
+# Sebastián Salas Leitón
 
-* I am a Computer Engineer student from [Limon, Costa Rica](https://www.youtube.com/watch?v=7OgZMHPwRLY)
+Estudiante de Ingeniería en Computación en el Instituto Tecnológico de Costa Rica. Construyo páginas web y software a la medida.
 
+- **Portafolio:** [sebassldev.vercel.app](https://sebassldev.vercel.app)
+- **CV:** [Descargar PDF](https://sebassldev.vercel.app/cv.pdf)
+- **Trabajo para clientes:** [Esteti'Kas](https://estetikascr.com), sitio y reservas en línea para una clínica de medicina estética
 
+## Stack
 
+- **Lenguajes:** Python, C++, TypeScript / JavaScript, Rust, SQL
+- **Web:** Astro, React, Tailwind CSS
+- **Datos y nube:** Supabase, Vercel, Git / GitHub
+- **Sistemas:** Linux
 
-* I study in [Tecnological Institute of Costa Rica](https://www.tec.ac.cr)
+## Proyectos destacados
 
+- **Driver para teclado AULA F75 (Linux):** configuración del teclado por ingeniería inversa del protocolo HID.
+- **Apple Music Rust:** reproductor de escritorio ligero con Rust y Tauri.
+- **Batalla Naval con agente Monte Carlo:** proyecto de Análisis de Algoritmos, con un agente que juega contra el usuario. [Ver](https://github.com/Salaaaaas/PRY2-analisis)
 
+## Estadísticas
 
-* Techstack: ".py", "ts", ".html", ".css", ".js"
-
-## GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Salaaaaas&theme=dracula)](https://git.io/streak-stats)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&langs_count=8)
+![Top lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=Salaaaaas&layout=compact&theme=default&hide_border=true&langs_count=8)
